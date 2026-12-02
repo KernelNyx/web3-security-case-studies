@@ -89,7 +89,7 @@ The upgrade compiles and passes CI, but the proxy reads misaligned storage slots
 ## ⚡ Quickstart
 
 ```bash
-git clone https://github.com
+git clone https://github.com/KernelNyx/web3-security-case-studies.git
 cd web3-security-case-studies
 
 forge install
@@ -138,7 +138,7 @@ Each directory is self-contained: `WRITEUP.md` for the analysis, `PoC.t.sol` for
 For private protocol audits, collaborative audit sprints, or security research inquiries across all Web3 ecosystems, smart contracts, DeFi, bridges, L1/L2 infrastructure, and EVM protocols:
 
 * **Discord:** `@KernelNYX`
-* **GitHub:** [`://github.com`](https://://github.com)
+* **GitHub:** https://github.com/KernelNyx
 
 
 ## 📜 Disclosure
